@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="pokedex">
+
+        <div class="pokedex-left">
+            <div class="top-bar">
+                <div class="camera">
+                    <div class="camera-lens"></div>
+                </div>
+                <div class="lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-frame">
+                    <div id="screen" class="screen">
+                        <div class="screen-content" id="screen-content">
+                            <p class="hint">Selecciona un Pokémon</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="screen-lights">
+                    <div class="screen-light red"></div>
+                    <div class="screen-light blue"></div>
+                </div>
+            </div>
+
+            <div class="dpad-area">
+                <div class="dpad">
+                    <div class="dpad-v"></div>
+                    <div class="dpad-h"></div>
+                    <div class="dpad-center"></div>
+                </div>
+                <div class="buttons-ab">
+                    <button class="btn-b">B</button>
+                    <button class="btn-a" id="btn-a">A</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="hinge"></div>
+
+        <div class="pokedex-right">
+            <div class="list-screen-frame">
+                <div class="list-screen" id="list-screen">
+                    <div class="search-bar">
+                        <input type="text" id="search" placeholder="Buscar Pokémon..." />
+                    </div>
+                    <div id="pokemon-list" class="pokemon-list">
+                        <div class="loading">Cargando...</div>
+                    </div>
+                </div>
+            </div>
+            <div class="right-bottom">
+                <div class="speaker">
+                    <div class="speaker-line"></div>
+                    <div class="speaker-line"></div>
+                    <div class="speaker-line"></div>
+                    <div class="speaker-line"></div>
+                    <div class="speaker-line"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
